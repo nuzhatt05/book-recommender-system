@@ -4,7 +4,7 @@ User-based collaborative filtering recommender built on the Book-Crossing datase
 
 
 ## Overview
-- **Data:** 271,360 books, 1,149,780 ratings. Source: [add dataset link]. CSVs are not included because of their size; place them in a `data/` folder to rerun the notebook.
+- **Data:** 271,360 books, 1,149,780 ratings. CSVs are not included because of their size.
 - **Approach:** explicit ratings only → active users and books → user-item matrix (1,158 users × 1,720 books) → cosine similarity → recommendations from the 20 most similar users
 
 ## Method
@@ -25,7 +25,7 @@ Evaluated on 1,106 users. Absolute values are low, which is typical for sparse r
 
 ## Run Locally
 ```bash
-git clone https://github.com/[your-username]/book-recommender-system.git
+git clone https://github.com/nuzhatt05/book-recommender-system.git
 cd book-recommender-system
 pip install -r requirements.txt
 streamlit run app.py
